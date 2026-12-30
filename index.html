@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHOPNEST | Everyday Shopping</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="topline">WELCOME TO SHOPNEST • Everyday finds. Better prices.</div>
+
+<header class="site-header">
+    <a class="brand" href="#">shop<span>nest</span><i>.</i></a>
+
+    <form class="search" id="searchForm">
+        <span class="search-icon">⌕</span>
+        <input id="searchInput" type="search"
+        placeholder="Search for headphones, bags, books...">
+        <button type="submit">Search</button>
+    </form>
+
+    <div class="header-actions">
+        <button class="text-action" id="accountBtn">♙ Account</button>
+        <button class="text-action" id="wishlistBtn">♡ Wishlist
+            <b class="count" id="wishCount">0</b>
+        </button>
+        <button class="text-action" id="cartBtn">▢ Cart
+            <b class="count" id="cartCount">0</b>
+        </button>
+    </div>
+</header>
+
+<nav class="category-nav">
+    <button class="category-link active" data-category="All">All products</button>
+    <button class="category-link" data-category="Electronics">Electronics</button>
+    <button class="category-link" data-category="Fashion">Fashion</button>
+    <button class="category-link" data-category="Home">Home & Living</button>
+    <button class="category-link" data-category="Books">Books</button>
+    <button class="category-link" data-category="Beauty">Beauty</button>
+    <button class="category-link" data-category="Accessories">Accessories</button>
+</nav>
+
+<main>
+
+<section class="hero">
+    <div class="hero-copy">
+        <div class="eyebrow">✦ THE EVERYDAY EDIT</div>
+        <h1>Little things.<br><em>Big happiness.</em></h1>
+        <p>Discover useful finds, thoughtful essentials and everyday favourites — all in one place.</p>
+        <a class="primary-btn" href="#shop">Explore collection ↗</a>
+        <div class="hero-note">✦ Curated picks for your everyday life</div>
+    </div>
+
+    <div class="hero-art">
+        <div class="hero-orbit"></div>
+        <div class="hero-orbit orbit-two"></div>
+
+        <div class="hero-sticker sticker-top">GOOD<br>FINDS ✦</div>
+
+        <div class="hero-product hero-product-main">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85" alt="Headphones">
+        </div>
+
+        <div class="hero-product hero-product-small">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=85" alt="Watch">
+        </div>
+
+        <div class="hero-sticker sticker-bottom">MADE FOR<br>YOUR DAY</div>
+    </div>
+</section>
+
+<section class="benefits">
+    <div><span>✦</span><strong>Curated products</strong><small>Everyday essentials</small></div>
+    <div><span>↗</span><strong>Great value</strong><small>Prices you'll love</small></div>
+    <div><span>♡</span><strong>Save your picks</strong><small>Wishlist favourites</small></div>
+    <div><span>⌂</span><strong>Easy experience</strong><small>Simple shopping</small></div>
+</section>
+
+<section class="shop-section" id="shop">
+
+    <div class="section-heading">
+        <div>
+            <div class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</div>
+            <h2>Find your favourites<span>.</span></h2>
+            <p class="section-subtitle" id="resultText">Handpicked finds worth checking out.</p>
+        </div>
+
+        <label class="sort-wrap">
+            Sort by
+            <select id="sortSelect">
+                <option value="featured">Featured</option>
+                <option value="low">Price: Low to high</option>
+                <option value="high">Price: High to low</option>
+                <option value="rating">Top rated</option>
+                <option value="name">Name: A to Z</option>
+            </select>
+        </label>
+    </div>
+
+    <div class="filter-row">
+        <button class="filter-chip selected" data-category="All">All items</button>
+        <button class="filter-chip" data-category="Electronics">Electronics</button>
+        <button class="filter-chip" data-category="Fashion">Fashion</button>
+        <button class="filter-chip" data-category="Home">Home</button>
+        <button class="filter-chip" data-category="Books">Books</button>
+        <button class="filter-chip" data-category="Beauty">Beauty</button>
+        <button class="filter-chip" data-category="Accessories">Accessories</button>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <div class="empty-state hidden" id="emptyState">
+        <div>⌕</div>
+        <h3>No products found</h3>
+        <p>Try another search or category.</p>
+        <button class="outline-btn" id="clearSearch">Show all products</button>
+    </div>
+
+</section>
+
+<section class="newsletter">
+    <div>
+        <div class="eyebrow">THE SHOPNEST NOTE</div>
+        <h2>Good things are<br>worth discovering.</h2>
+        <p>Stay in the loop for new finds and special offers.</p>
+    </div>
+
+    <form id="newsletterForm">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit">Count me in ↗</button>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <a class="brand footer-brand" href="#">shop<span>nest</span><i>.</i></a>
+    <p>Everyday finds. Better prices.</p>
+
+    <div class="footer-links">
+        <a href="#shop">Shop</a>
+        <a href="#" id="aboutLink">About</a>
+        <a href="#" id="contactLink">Contact</a>
+        <a href="#" id="returnsLink">Returns</a>
+    </div>
+
+    <small>© 2026 SHOPNEST. Student project demo — no real orders or payments.</small>
+</footer>
+
+<div class="overlay hidden" id="overlay"></div>
+
+<aside class="side-panel hidden" id="sidePanel">
+    <div class="panel-head">
+        <div>
+            <span class="eyebrow">YOUR SHOPPING SPACE</span>
+            <h2 id="panelTitle">Your cart</h2>
+        </div>
+        <button class="icon-btn" id="closePanel">✕</button>
+    </div>
+    <div id="panelContent"></div>
+</aside>
+
+<div class="modal-backdrop hidden" id="modalBackdrop">
+    <section class="modal">
+        <button class="icon-btn modal-close" id="closeModal">✕</button>
+        <div id="modalContent"></div>
+    </section>
+</div>
+
+<div class="toast" id="toast"></div>
+
+</body>
+</html>
